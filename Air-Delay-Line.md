@@ -7,7 +7,7 @@ The basic air delay line is quite simple to make but will suffer large amounts o
 * Microphone circuit ([CPC site](http://cpc.farnell.com/velleman-kit/vma309/sound-sensor-module-for-arduino/dp/SC14406), [data sheet download from Elegoo Upgraded 37-in-1 Sensor Kit V2.0, small sound](https://www.elegoo.com/download/))
 * Speaker/ buzzer circuit ([CPC site](http://cpc.farnell.com/velleman-kit/vma319/active-buzzer-module-for-arduino/dp/SC14416?ost=sc14416&searchView=table&iscrfnonsku=false&ddkey=http%3Aen-CPC%2FCPC_United_Kingdom%2Fsearch), [data sheet download from Elegoo Upgraded 37-in-1 Sensor Kit V2.0, active buzzer](https://www.elegoo.com/download/))
 * Arduino Cuttlefish (can use any Arduino)
-     ** ([Buy from Ground Electronics](https://groundelectronics.com/products/cuttlefish-kit))
+      ([Buy from Ground Electronics](https://groundelectronics.com/products/cuttlefish-kit))
 * Wires longer than the tube (both circuits will need GROUND, +5V, and SIGNAL)
 * LEDs (mainly for testing purposes, so that output or input of each circuit can be seen from the other end of the tube)
 * Oscilloscopes are very useful for circuit testing (recommend: TBS 1072B)
@@ -24,4 +24,4 @@ Over the course of making the delay line there have been a number of ideas that 
 * Volume control for speaker
 
 ---
-For [[Blog Post]( http://www.embecosm.com/2017/08/31/air-delay-lines/ ‎)]
+For [Blog Post]( http://www.embecosm.com/2017/08/31/air-delay-lines/ ‎)
